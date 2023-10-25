@@ -1,5 +1,5 @@
 [Introduction to Help Desk Support Roles](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5){:target="_blank"}
-
+### IN PROGRESS
 ## What role does the help desk professional play within an organization, particularly in relation to customers?
 ## The article differentiates between hard and soft skills. In your culture or community, are there specific skills that are highly valued? 
 ## How do they compare to the skills mentioned in the article?
