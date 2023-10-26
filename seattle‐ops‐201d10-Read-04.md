@@ -12,3 +12,6 @@
 ## Think about a technological device particularly popular in your culture or community. Imagine a scenario where issues arise: how would you 
 apply CompTIA A+ troubleshooting methodology to help, while considering the end-user's cultural background?
 - I will great the user briefly and let him know I will take care of his problem and the issue will be fixed. I make sure I ask questions to clearly understand the problem. I would implement some solutions and will test the fix to make sure it works. During the fix, I'll engage with some small talks to the customer to communicate attention and help, and try to distract him from the stress and inconvenience  he's facing until problem solved. Meanwhile (or if needed after) working on documenting the issue and the steps and process to solve the problem. Also, I'll explain to him what was the issue and how he can avoid running to the problem and what would be the fix and emphasize we are always there to help. And if there is no questions I wish him a good day.
+
+## Things I want to know about:
+- Some documenting samples and what kind of data bases they're stored and in actual help desk, how they can access to those solutions? Is it like a graphical interface or it's command base?
