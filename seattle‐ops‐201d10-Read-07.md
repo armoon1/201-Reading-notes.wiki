@@ -13,6 +13,7 @@
 ## Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?
 - It's a powerfull language and faily easy to learn, with some practice easy to master in comparison to other languages.
 
-
+## Thing I want to learn more:
+- Powershell :)
 
 *1 https://www.techthoughts.info/ps1-should-you-learn-powershell/
