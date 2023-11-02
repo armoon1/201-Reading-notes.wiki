@@ -1,4 +1,4 @@
-# What is a Standard Operating Procedure (SOP), and why is it important for an organization?
+###  What is a Standard Operating Procedure (SOP), and why is it important for an organization?
 - SOP is an standard method to implement a policy which encourage consistency in execution, and is critical for demonstrating compliance with or achievement of targets described in a service level agreement.
 
 # What are the three types of documents that should be included in an SOP manual? Briefly describe each type.
