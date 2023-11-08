@@ -1,4 +1,3 @@
-## working on it
 ### How has virtualization evolved beyond desktops and servers?
 - It extended to network and storage domains and transformed data management. Also, it has enabled creation of scalable visualized resources like cloud computing.
 
